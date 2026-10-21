@@ -3,9 +3,10 @@ input_files/
 .spyproject/
 output_files/
 .idea/
-
+exp2
 # 数据集
-data/input/xes/*.xes
+data
 # 第三方jar包
 external_tools/*.jar
 external_tools/**/*.jar
+lightning_logs
