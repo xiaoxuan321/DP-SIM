@@ -1,0 +1,557 @@
+<?xml version="1.0" ?><definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://www.omg.org/bpmn20" exporter="ProM. http://www.promtools.org/prom6" exporterVersion="6.3" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd"><process id="proc_731395981">
+<startEvent id="node_534a7063-be0d-4695-ae7d-644766cbaf7e" name=""/>
+<endEvent id="node_5b5f601f-00ef-4a20-922b-00c00637c3be" name=""/>
+<task id="node_41590c4f-cce7-42a1-8704-13c5b5fffd18" name="W_Call after offers">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_592cc2e3-87fe-476c-9da5-658f61679f9c" name="W_Assess potential fraud">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_209794c8-8554-4e60-a0ba-5f5086ca3ad9" name="W_Validate application">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_c22c2cec-72e4-4508-a227-e1fb96b71a0a" name="End"/>
+<task id="node_71395f5f-627c-438b-9ce0-1c902fce9110" name="W_Shortened completion"/>
+<task id="node_18cb919b-09ca-463f-95eb-4aa8373bd5da" name="W_Handle leads">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_5bd7ea49-9801-4b9b-9ab5-28c54ee0a6b2" name="W_Complete application">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_144470d5-be93-4d46-874f-199198c8724b" name="W_Call incomplete files">
+<standardLoopCharacteristics testBefore="false"/>
+</task>
+<task id="node_c4b8c111-23b7-43a9-86db-d175fbd5b22f" name="Start"/>
+<exclusiveGateway id="node_695a9d28-82b2-4d1d-9fab-e6a359622a15" name="" gatewayDirection="Converging">
+<incoming>
+node_23e89d83-8a34-400d-885e-e69cdfd16e93</incoming>
+<incoming>
+node_885e647c-2845-4ea2-ad98-f64670eaeba0</incoming>
+<outgoing>
+node_52346a27-6287-4e47-bb05-22b4dd65eb20</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705" name="" gatewayDirection="Converging">
+<incoming>
+node_93ad8f79-e2f4-4e20-8ee2-28e0bd97833a</incoming>
+<incoming>
+node_ffd12862-2b9c-43d8-8366-7882dd055aa8</incoming>
+<incoming>
+node_f4cb6d80-818b-4a06-a15a-451c1d4e6110</incoming>
+<outgoing>
+node_4c6ce855-79d3-4af9-b324-65e426ef1e4b</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_cfab9fb8-e033-444b-8b5d-5a6a97cd5e56" name="" gatewayDirection="Converging">
+<incoming>
+node_45618a11-7f8e-46a3-9236-204567922fdb</incoming>
+<incoming>
+node_03a3bf8b-15b3-480a-bde0-48256cb88c1d</incoming>
+<outgoing>
+node_4459c756-f655-446f-9d13-6dbf2515b229</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_45431291-9f31-4aa3-8e8a-ae1cda9c4f3d" name="" gatewayDirection="Diverging">
+<incoming>
+node_b16a83b5-32af-40d6-9b92-4a3cfa2bbf65</incoming>
+<outgoing>
+node_45618a11-7f8e-46a3-9236-204567922fdb</outgoing>
+<outgoing>
+node_69c9083c-bf77-422b-bea5-7000e8e4ce26</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_439faa97-6aa8-4cac-9bdf-d601ae5fe8d1" name="" gatewayDirection="Converging">
+<incoming>
+node_bb1d9656-c987-4b8d-ae48-b2888ea6c883</incoming>
+<incoming>
+node_9d10e22f-99a0-46fa-9963-e6d8d051101d</incoming>
+<outgoing>
+node_64ca2789-c909-4d88-98ce-777c63fa7adb</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_f130aa0f-6bc5-4e42-ae8b-2920386b469c" name="" gatewayDirection="Converging">
+<incoming>
+node_b8f51c26-e524-42d4-ac8c-2f175a4646e4</incoming>
+<incoming>
+node_42827a47-ee70-4b71-ad30-4a4905094d1e</incoming>
+<outgoing>
+node_ec56c508-cab3-459a-a490-d687a6a02747</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_3d69855b-676d-4311-a755-effcac7645d2" name="" gatewayDirection="Diverging">
+<incoming>
+node_b3ac5ac0-d4b7-4ed2-b449-76b0188ba859</incoming>
+<outgoing>
+node_1a0135c7-52ef-43f0-a80a-79cf17f4da90</outgoing>
+<outgoing>
+node_03a3bf8b-15b3-480a-bde0-48256cb88c1d</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_8a069749-3d77-4cd4-bd27-ded660b2f594" name="" gatewayDirection="Converging">
+<incoming>
+node_ea23aaf1-3e07-40c0-b51a-60c401008534</incoming>
+<incoming>
+node_1a0135c7-52ef-43f0-a80a-79cf17f4da90</incoming>
+<outgoing>
+node_b8f51c26-e524-42d4-ac8c-2f175a4646e4</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_f2d80ba5-0ef9-4890-a06d-967ae2ece353" name="" gatewayDirection="Converging">
+<incoming>
+node_52346a27-6287-4e47-bb05-22b4dd65eb20</incoming>
+<incoming>
+node_8006de3b-81b5-402b-af82-7de90fcc9904</incoming>
+<outgoing>
+node_4da52921-27b7-4def-b066-8153bd6de1bb</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_af04df52-1f0f-407b-9238-8fae02efa740" name="" gatewayDirection="Diverging">
+<incoming>
+node_a20c6b49-5b3d-4da1-ba1a-6edb3c9afef7</incoming>
+<outgoing>
+node_12e65fd8-e650-4427-bfa5-d08104a2b876</outgoing>
+<outgoing>
+node_49bd62d1-fff6-4417-9368-ca34745ace12</outgoing>
+<outgoing>
+node_885e647c-2845-4ea2-ad98-f64670eaeba0</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_a4c498d9-1051-4051-9f49-a2816e8d22a0" name="" gatewayDirection="Converging">
+<incoming>
+node_64ca2789-c909-4d88-98ce-777c63fa7adb</incoming>
+<incoming>
+node_69c9083c-bf77-422b-bea5-7000e8e4ce26</incoming>
+<outgoing>
+node_a2c62ebe-b870-4a03-ac0b-b15c94724167</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_5c241059-b970-4737-86a9-3d44dff5e871" name="" gatewayDirection="Diverging">
+<incoming>
+node_fef26a88-5bfd-4c21-8489-7a1b6887e364</incoming>
+<outgoing>
+node_19573b95-1ebc-4afd-881e-8c66a06978a9</outgoing>
+<outgoing>
+node_9d10e22f-99a0-46fa-9963-e6d8d051101d</outgoing>
+<outgoing>
+node_ea23aaf1-3e07-40c0-b51a-60c401008534</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_d7762ae2-19db-4c70-8778-d001e72402a4" name="" gatewayDirection="Diverging">
+<incoming>
+node_1ed8c0cf-7c45-4dba-a172-fd4af6b671e9</incoming>
+<outgoing>
+node_23e89d83-8a34-400d-885e-e69cdfd16e93</outgoing>
+<outgoing>
+node_93ad8f79-e2f4-4e20-8ee2-28e0bd97833a</outgoing>
+</exclusiveGateway>
+<exclusiveGateway id="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2" name="" gatewayDirection="Diverging">
+<incoming>
+node_f452ce22-bd67-4bb0-942e-cac1b44cb0e7</incoming>
+<outgoing>
+node_8006de3b-81b5-402b-af82-7de90fcc9904</outgoing>
+<outgoing>
+node_6c2a11d5-5c3e-4df2-a1f8-141480e8c419</outgoing>
+<outgoing>
+node_ffd12862-2b9c-43d8-8366-7882dd055aa8</outgoing>
+</exclusiveGateway>
+<sequenceFlow id="node_a82fc9ca-670a-4adc-8c45-a7bfb3ae80d2" name="" sourceRef="node_c22c2cec-72e4-4508-a227-e1fb96b71a0a" targetRef="node_5b5f601f-00ef-4a20-922b-00c00637c3be"/>
+<sequenceFlow id="node_b16a83b5-32af-40d6-9b92-4a3cfa2bbf65" name="" sourceRef="node_534a7063-be0d-4695-ae7d-644766cbaf7e" targetRef="node_45431291-9f31-4aa3-8e8a-ae1cda9c4f3d"/>
+<sequenceFlow id="node_fef26a88-5bfd-4c21-8489-7a1b6887e364" name="" sourceRef="node_c4b8c111-23b7-43a9-86db-d175fbd5b22f" targetRef="node_5c241059-b970-4737-86a9-3d44dff5e871"/>
+<sequenceFlow id="node_19573b95-1ebc-4afd-881e-8c66a06978a9" name="" sourceRef="node_5c241059-b970-4737-86a9-3d44dff5e871" targetRef="node_18cb919b-09ca-463f-95eb-4aa8373bd5da"/>
+<sequenceFlow id="node_b3ac5ac0-d4b7-4ed2-b449-76b0188ba859" name="" sourceRef="node_5bd7ea49-9801-4b9b-9ab5-28c54ee0a6b2" targetRef="node_3d69855b-676d-4311-a755-effcac7645d2"/>
+<sequenceFlow id="node_f452ce22-bd67-4bb0-942e-cac1b44cb0e7" name="" sourceRef="node_41590c4f-cce7-42a1-8704-13c5b5fffd18" targetRef="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2"/>
+<sequenceFlow id="node_6c2a11d5-5c3e-4df2-a1f8-141480e8c419" name="" sourceRef="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2" targetRef="node_71395f5f-627c-438b-9ce0-1c902fce9110"/>
+<sequenceFlow id="node_a20c6b49-5b3d-4da1-ba1a-6edb3c9afef7" name="" sourceRef="node_209794c8-8554-4e60-a0ba-5f5086ca3ad9" targetRef="node_af04df52-1f0f-407b-9238-8fae02efa740"/>
+<sequenceFlow id="node_12e65fd8-e650-4427-bfa5-d08104a2b876" name="" sourceRef="node_af04df52-1f0f-407b-9238-8fae02efa740" targetRef="node_144470d5-be93-4d46-874f-199198c8724b"/>
+<sequenceFlow id="node_49bd62d1-fff6-4417-9368-ca34745ace12" name="" sourceRef="node_af04df52-1f0f-407b-9238-8fae02efa740" targetRef="node_592cc2e3-87fe-476c-9da5-658f61679f9c"/>
+<sequenceFlow id="node_1ed8c0cf-7c45-4dba-a172-fd4af6b671e9" name="" sourceRef="node_144470d5-be93-4d46-874f-199198c8724b" targetRef="node_d7762ae2-19db-4c70-8778-d001e72402a4"/>
+<sequenceFlow id="node_4c6ce855-79d3-4af9-b324-65e426ef1e4b" name="" sourceRef="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705" targetRef="node_209794c8-8554-4e60-a0ba-5f5086ca3ad9"/>
+<sequenceFlow id="node_f4cb6d80-818b-4a06-a15a-451c1d4e6110" name="" sourceRef="node_592cc2e3-87fe-476c-9da5-658f61679f9c" targetRef="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705"/>
+<sequenceFlow id="node_93ad8f79-e2f4-4e20-8ee2-28e0bd97833a" name="" sourceRef="node_d7762ae2-19db-4c70-8778-d001e72402a4" targetRef="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705"/>
+<sequenceFlow id="node_ffd12862-2b9c-43d8-8366-7882dd055aa8" name="" sourceRef="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2" targetRef="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705"/>
+<sequenceFlow id="node_bb1d9656-c987-4b8d-ae48-b2888ea6c883" name="" sourceRef="node_18cb919b-09ca-463f-95eb-4aa8373bd5da" targetRef="node_439faa97-6aa8-4cac-9bdf-d601ae5fe8d1"/>
+<sequenceFlow id="node_9d10e22f-99a0-46fa-9963-e6d8d051101d" name="" sourceRef="node_5c241059-b970-4737-86a9-3d44dff5e871" targetRef="node_439faa97-6aa8-4cac-9bdf-d601ae5fe8d1"/>
+<sequenceFlow id="node_ea23aaf1-3e07-40c0-b51a-60c401008534" name="" sourceRef="node_5c241059-b970-4737-86a9-3d44dff5e871" targetRef="node_8a069749-3d77-4cd4-bd27-ded660b2f594"/>
+<sequenceFlow id="node_1a0135c7-52ef-43f0-a80a-79cf17f4da90" name="" sourceRef="node_3d69855b-676d-4311-a755-effcac7645d2" targetRef="node_8a069749-3d77-4cd4-bd27-ded660b2f594"/>
+<sequenceFlow id="node_4da52921-27b7-4def-b066-8153bd6de1bb" name="" sourceRef="node_f2d80ba5-0ef9-4890-a06d-967ae2ece353" targetRef="node_c22c2cec-72e4-4508-a227-e1fb96b71a0a"/>
+<sequenceFlow id="node_52346a27-6287-4e47-bb05-22b4dd65eb20" name="" sourceRef="node_695a9d28-82b2-4d1d-9fab-e6a359622a15" targetRef="node_f2d80ba5-0ef9-4890-a06d-967ae2ece353"/>
+<sequenceFlow id="node_8006de3b-81b5-402b-af82-7de90fcc9904" name="" sourceRef="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2" targetRef="node_f2d80ba5-0ef9-4890-a06d-967ae2ece353"/>
+<sequenceFlow id="node_a2c62ebe-b870-4a03-ac0b-b15c94724167" name="" sourceRef="node_a4c498d9-1051-4051-9f49-a2816e8d22a0" targetRef="node_5bd7ea49-9801-4b9b-9ab5-28c54ee0a6b2"/>
+<sequenceFlow id="node_64ca2789-c909-4d88-98ce-777c63fa7adb" name="" sourceRef="node_439faa97-6aa8-4cac-9bdf-d601ae5fe8d1" targetRef="node_a4c498d9-1051-4051-9f49-a2816e8d22a0"/>
+<sequenceFlow id="node_69c9083c-bf77-422b-bea5-7000e8e4ce26" name="" sourceRef="node_45431291-9f31-4aa3-8e8a-ae1cda9c4f3d" targetRef="node_a4c498d9-1051-4051-9f49-a2816e8d22a0"/>
+<sequenceFlow id="node_4459c756-f655-446f-9d13-6dbf2515b229" name="" sourceRef="node_cfab9fb8-e033-444b-8b5d-5a6a97cd5e56" targetRef="node_c4b8c111-23b7-43a9-86db-d175fbd5b22f"/>
+<sequenceFlow id="node_ec56c508-cab3-459a-a490-d687a6a02747" name="" sourceRef="node_f130aa0f-6bc5-4e42-ae8b-2920386b469c" targetRef="node_41590c4f-cce7-42a1-8704-13c5b5fffd18"/>
+<sequenceFlow id="node_b8f51c26-e524-42d4-ac8c-2f175a4646e4" name="" sourceRef="node_8a069749-3d77-4cd4-bd27-ded660b2f594" targetRef="node_f130aa0f-6bc5-4e42-ae8b-2920386b469c"/>
+<sequenceFlow id="node_42827a47-ee70-4b71-ad30-4a4905094d1e" name="" sourceRef="node_71395f5f-627c-438b-9ce0-1c902fce9110" targetRef="node_f130aa0f-6bc5-4e42-ae8b-2920386b469c"/>
+<sequenceFlow id="node_45618a11-7f8e-46a3-9236-204567922fdb" name="" sourceRef="node_45431291-9f31-4aa3-8e8a-ae1cda9c4f3d" targetRef="node_cfab9fb8-e033-444b-8b5d-5a6a97cd5e56"/>
+<sequenceFlow id="node_23e89d83-8a34-400d-885e-e69cdfd16e93" name="" sourceRef="node_d7762ae2-19db-4c70-8778-d001e72402a4" targetRef="node_695a9d28-82b2-4d1d-9fab-e6a359622a15"/>
+<sequenceFlow id="node_03a3bf8b-15b3-480a-bde0-48256cb88c1d" name="" sourceRef="node_3d69855b-676d-4311-a755-effcac7645d2" targetRef="node_cfab9fb8-e033-444b-8b5d-5a6a97cd5e56"/>
+<sequenceFlow id="node_885e647c-2845-4ea2-ad98-f64670eaeba0" name="" sourceRef="node_af04df52-1f0f-407b-9238-8fae02efa740" targetRef="node_695a9d28-82b2-4d1d-9fab-e6a359622a15"/>
+</process>
+<bpmndi:BPMNDiagram id="id_-1375284904">
+<bpmndi:BPMNPlane bpmnElement="proc_731395981">
+<bpmndi:BPMNShape bpmnElement="node_5bd7ea49-9801-4b9b-9ab5-28c54ee0a6b2">
+<dc:Bounds x="711.0" y="191.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_a4c498d9-1051-4051-9f49-a2816e8d22a0">
+<dc:Bounds x="636.0" y="184.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_144470d5-be93-4d46-874f-199198c8724b">
+<dc:Bounds x="1606.0" y="161.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_695a9d28-82b2-4d1d-9fab-e6a359622a15">
+<dc:Bounds x="1811.0" y="191.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_af04df52-1f0f-407b-9238-8fae02efa740">
+<dc:Bounds x="1531.0" y="167.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_439faa97-6aa8-4cac-9bdf-d601ae5fe8d1">
+<dc:Bounds x="561.0" y="194.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_c22c2cec-72e4-4508-a227-e1fb96b71a0a">
+<dc:Bounds x="1961.0" y="166.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_c4b8c111-23b7-43a9-86db-d175fbd5b22f">
+<dc:Bounds x="226.0" y="185.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_592cc2e3-87fe-476c-9da5-658f61679f9c">
+<dc:Bounds x="1606.0" y="231.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_534a7063-be0d-4695-ae7d-644766cbaf7e">
+<dc:Bounds x="1.0" y="177.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_13843cf7-ac71-4d08-a8cd-6d83cec82ca2">
+<dc:Bounds x="1196.0" y="186.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_41590c4f-cce7-42a1-8704-13c5b5fffd18">
+<dc:Bounds x="1066.0" y="176.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_45431291-9f31-4aa3-8e8a-ae1cda9c4f3d">
+<dc:Bounds x="76.0" y="177.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_f130aa0f-6bc5-4e42-ae8b-2920386b469c">
+<dc:Bounds x="991.0" y="201.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_c0ec64fc-1dd8-43be-b38e-0b9ff4013705">
+<dc:Bounds x="1298.5" y="187.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_209794c8-8554-4e60-a0ba-5f5086ca3ad9">
+<dc:Bounds x="1401.0" y="159.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_71395f5f-627c-438b-9ce0-1c902fce9110">
+<dc:Bounds x="1271.0" y="242.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_8a069749-3d77-4cd4-bd27-ded660b2f594">
+<dc:Bounds x="916.0" y="188.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_5c241059-b970-4737-86a9-3d44dff5e871">
+<dc:Bounds x="356.0" y="179.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_cfab9fb8-e033-444b-8b5d-5a6a97cd5e56">
+<dc:Bounds x="151.0" y="204.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_18cb919b-09ca-463f-95eb-4aa8373bd5da">
+<dc:Bounds x="431.0" y="217.0" width="80.0" height="40.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_5b5f601f-00ef-4a20-922b-00c00637c3be">
+<dc:Bounds x="2091.0" y="173.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_3d69855b-676d-4311-a755-effcac7645d2">
+<dc:Bounds x="841.0" y="212.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_d7762ae2-19db-4c70-8778-d001e72402a4">
+<dc:Bounds x="1736.0" y="215.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape bpmnElement="node_f2d80ba5-0ef9-4890-a06d-967ae2ece353">
+<dc:Bounds x="1886.0" y="171.5" width="25.0" height="25.0"/>
+<bpmndi:BPMNLabel/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNEdge bpmnElement="node_23e89d83-8a34-400d-885e-e69cdfd16e93">
+<di:waypoint x="1748.5" y="228.0"/>
+<di:waypoint x="1823.5" y="204.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_b3ac5ac0-d4b7-4ed2-b449-76b0188ba859">
+<di:waypoint x="751.0" y="211.0"/>
+<di:waypoint x="853.5" y="225.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_12e65fd8-e650-4427-bfa5-d08104a2b876">
+<di:waypoint x="1543.5" y="180.0"/>
+<di:waypoint x="1646.0" y="181.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_b8f51c26-e524-42d4-ac8c-2f175a4646e4">
+<di:waypoint x="928.5" y="201.0"/>
+<di:waypoint x="1003.5" y="214.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_45618a11-7f8e-46a3-9236-204567922fdb">
+<di:waypoint x="88.5" y="190.0"/>
+<di:waypoint x="163.5" y="217.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_93ad8f79-e2f4-4e20-8ee2-28e0bd97833a">
+<di:waypoint x="1748.5" y="228.0"/>
+<di:waypoint x="1646.0" y="301.0"/>
+<di:waypoint x="1543.5" y="301.0"/>
+<di:waypoint x="1441.0" y="301.0"/>
+<di:waypoint x="1311.0" y="200.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_885e647c-2845-4ea2-ad98-f64670eaeba0">
+<di:waypoint x="1543.5" y="180.0"/>
+<di:waypoint x="1646.0" y="131.0"/>
+<di:waypoint x="1748.5" y="131.0"/>
+<di:waypoint x="1823.5" y="204.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_4459c756-f655-446f-9d13-6dbf2515b229">
+<di:waypoint x="163.5" y="217.0"/>
+<di:waypoint x="266.0" y="205.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_49bd62d1-fff6-4417-9368-ca34745ace12">
+<di:waypoint x="1543.5" y="180.0"/>
+<di:waypoint x="1646.0" y="251.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_69c9083c-bf77-422b-bea5-7000e8e4ce26">
+<di:waypoint x="88.5" y="190.0"/>
+<di:waypoint x="163.5" y="114.0"/>
+<di:waypoint x="266.0" y="114.0"/>
+<di:waypoint x="368.5" y="114.0"/>
+<di:waypoint x="471.0" y="114.0"/>
+<di:waypoint x="573.5" y="114.0"/>
+<di:waypoint x="648.5" y="197.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_42827a47-ee70-4b71-ad30-4a4905094d1e">
+<di:waypoint x="1311.0" y="262.0"/>
+<di:waypoint x="1208.5" y="246.0"/>
+<di:waypoint x="1106.0" y="246.0"/>
+<di:waypoint x="1003.5" y="214.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_a82fc9ca-670a-4adc-8c45-a7bfb3ae80d2">
+<di:waypoint x="2001.0" y="186.0"/>
+<di:waypoint x="2103.5" y="186.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_ffd12862-2b9c-43d8-8366-7882dd055aa8">
+<di:waypoint x="1208.5" y="199.0"/>
+<di:waypoint x="1311.0" y="200.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_a2c62ebe-b870-4a03-ac0b-b15c94724167">
+<di:waypoint x="648.5" y="197.0"/>
+<di:waypoint x="751.0" y="211.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_f452ce22-bd67-4bb0-942e-cac1b44cb0e7">
+<di:waypoint x="1106.0" y="196.0"/>
+<di:waypoint x="1208.5" y="199.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_64ca2789-c909-4d88-98ce-777c63fa7adb">
+<di:waypoint x="573.5" y="207.0"/>
+<di:waypoint x="648.5" y="197.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_19573b95-1ebc-4afd-881e-8c66a06978a9">
+<di:waypoint x="368.5" y="192.0"/>
+<di:waypoint x="471.0" y="237.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_b16a83b5-32af-40d6-9b92-4a3cfa2bbf65">
+<di:waypoint x="13.5" y="190.0"/>
+<di:waypoint x="88.5" y="190.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_ea23aaf1-3e07-40c0-b51a-60c401008534">
+<di:waypoint x="368.5" y="192.0"/>
+<di:waypoint x="471.0" y="155.0"/>
+<di:waypoint x="573.5" y="155.0"/>
+<di:waypoint x="648.5" y="155.0"/>
+<di:waypoint x="751.0" y="155.0"/>
+<di:waypoint x="853.5" y="155.0"/>
+<di:waypoint x="928.5" y="201.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_9d10e22f-99a0-46fa-9963-e6d8d051101d">
+<di:waypoint x="368.5" y="192.0"/>
+<di:waypoint x="471.0" y="187.0"/>
+<di:waypoint x="573.5" y="207.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_03a3bf8b-15b3-480a-bde0-48256cb88c1d">
+<di:waypoint x="853.5" y="225.0"/>
+<di:waypoint x="751.0" y="287.0"/>
+<di:waypoint x="648.5" y="287.0"/>
+<di:waypoint x="573.5" y="287.0"/>
+<di:waypoint x="471.0" y="287.0"/>
+<di:waypoint x="368.5" y="287.0"/>
+<di:waypoint x="266.0" y="287.0"/>
+<di:waypoint x="163.5" y="217.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_f4cb6d80-818b-4a06-a15a-451c1d4e6110">
+<di:waypoint x="1646.0" y="251.0"/>
+<di:waypoint x="1543.5" y="229.0"/>
+<di:waypoint x="1441.0" y="229.0"/>
+<di:waypoint x="1311.0" y="200.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_ec56c508-cab3-459a-a490-d687a6a02747">
+<di:waypoint x="1003.5" y="214.0"/>
+<di:waypoint x="1106.0" y="196.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_8006de3b-81b5-402b-af82-7de90fcc9904">
+<di:waypoint x="1208.5" y="199.0"/>
+<di:waypoint x="1311.0" y="101.0"/>
+<di:waypoint x="1441.0" y="101.0"/>
+<di:waypoint x="1543.5" y="101.0"/>
+<di:waypoint x="1646.0" y="101.0"/>
+<di:waypoint x="1748.5" y="101.0"/>
+<di:waypoint x="1823.5" y="101.0"/>
+<di:waypoint x="1898.5" y="184.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_1a0135c7-52ef-43f0-a80a-79cf17f4da90">
+<di:waypoint x="853.5" y="225.0"/>
+<di:waypoint x="928.5" y="201.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_52346a27-6287-4e47-bb05-22b4dd65eb20">
+<di:waypoint x="1823.5" y="204.0"/>
+<di:waypoint x="1898.5" y="184.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_6c2a11d5-5c3e-4df2-a1f8-141480e8c419">
+<di:waypoint x="1208.5" y="199.0"/>
+<di:waypoint x="1311.0" y="262.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_4da52921-27b7-4def-b066-8153bd6de1bb">
+<di:waypoint x="1898.5" y="184.0"/>
+<di:waypoint x="2001.0" y="186.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_1ed8c0cf-7c45-4dba-a172-fd4af6b671e9">
+<di:waypoint x="1646.0" y="181.0"/>
+<di:waypoint x="1748.5" y="228.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_fef26a88-5bfd-4c21-8489-7a1b6887e364">
+<di:waypoint x="266.0" y="205.0"/>
+<di:waypoint x="368.5" y="192.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_bb1d9656-c987-4b8d-ae48-b2888ea6c883">
+<di:waypoint x="471.0" y="237.0"/>
+<di:waypoint x="573.5" y="207.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_a20c6b49-5b3d-4da1-ba1a-6edb3c9afef7">
+<di:waypoint x="1441.0" y="179.0"/>
+<di:waypoint x="1543.5" y="180.0"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge bpmnElement="node_4c6ce855-79d3-4af9-b324-65e426ef1e4b">
+<di:waypoint x="1311.0" y="200.0"/>
+<di:waypoint x="1441.0" y="179.0"/>
+</bpmndi:BPMNEdge>
+</bpmndi:BPMNPlane>
+</bpmndi:BPMNDiagram>
+<qbp:processSimulationInfo xmlns:qbp="http://www.qbp-simulator.com/Schema201212" id="qbp_0fddc466-e28c-41ab-880b-c81027d87759" processInstances="5718" startDateTime="2016-10-24T09:08:47.999999+00:00" currency="EUR">
+  <qbp:arrivalRateDistribution type="EXPONENTIAL" mean="0" arg1="3300.46" arg2="0">
+    <qbp:timeUnit>seconds</qbp:timeUnit>
+  </qbp:arrivalRateDistribution>
+  <qbp:timetables>
+    <qbp:timetable id="QBP_ARR_DEFAULT_TIMETABLE" default="true" name="24/7">
+      <qbp:rules>
+        <qbp:rule fromTime="00:00:00.000+00:00" toTime="23:59:59.999+00:00" fromWeekDay="MONDAY" toWeekDay="SUNDAY"/>
+      </qbp:rules>
+    </qbp:timetable>
+    <qbp:timetable id="QBP_RES_DEFAULT_TIMETABLE" default="false" name="24/7">
+      <qbp:rules>
+        <qbp:rule fromTime="00:00:00.000+00:00" toTime="23:59:59.999+00:00" fromWeekDay="MONDAY" toWeekDay="SUNDAY"/>
+      </qbp:rules>
+    </qbp:timetable>
+  </qbp:timetables>
+  <qbp:resources>
+    <qbp:resource id="QBP_DEFAULT_RESOURCE" name="SYSTEM" totalAmount="100000" costPerHour="20" timetableId="QBP_ARR_DEFAULT_TIMETABLE"/>
+  </qbp:resources>
+  <qbp:elements>
+    <qbp:element id="qbp_58c4cccc-b09a-4f10-ad95-b3075a6d078a" elementId="node_41590c4f-cce7-42a1-8704-13c5b5fffd18">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="139.52" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_04defcab-6428-4360-8659-e77d8dc6b55d" elementId="node_592cc2e3-87fe-476c-9da5-658f61679f9c">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="82.4" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_790cda55-5250-49a3-a2b0-929546ba0a59" elementId="node_209794c8-8554-4e60-a0ba-5f5086ca3ad9">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="553.12" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_56b3954a-31cc-4e4d-9f7c-b535b4bd3db0" elementId="node_71395f5f-627c-438b-9ce0-1c902fce9110">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="3.0" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_880ecb29-2644-41e5-b823-b7e10df10934" elementId="node_18cb919b-09ca-463f-95eb-4aa8373bd5da">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="106.99" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_9646e2c8-8d03-4b27-93b9-b5989147d0db" elementId="node_5bd7ea49-9801-4b9b-9ab5-28c54ee0a6b2">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="736.71" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_ce3158fe-6934-425f-b2f9-729f69b9c71c" elementId="node_144470d5-be93-4d46-874f-199198c8724b">
+      <qbp:durationDistribution type="EXPONENTIAL" mean="0" arg1="202.66" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_8a957fca-3229-416e-a321-26cf3485c408" elementId="node_c22c2cec-72e4-4508-a227-e1fb96b71a0a">
+      <qbp:durationDistribution type="FIXED" mean="0" arg1="0" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+    <qbp:element id="qbp_bee4a0e2-4cb3-4a1f-b487-7bcc1a7292cd" elementId="node_c4b8c111-23b7-43a9-86db-d175fbd5b22f">
+      <qbp:durationDistribution type="FIXED" mean="0" arg1="0" arg2="0">
+        <qbp:timeUnit>seconds</qbp:timeUnit>
+      </qbp:durationDistribution>
+      <qbp:resourceIds>
+        <qbp:resourceId>QBP_DEFAULT_RESOURCE</qbp:resourceId>
+      </qbp:resourceIds>
+    </qbp:element>
+  </qbp:elements>
+  <qbp:sequenceFlows>
+    <qbp:sequenceFlow elementId="node_45618a11-7f8e-46a3-9236-204567922fdb" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_69c9083c-bf77-422b-bea5-7000e8e4ce26" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_03a3bf8b-15b3-480a-bde0-48256cb88c1d" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_1a0135c7-52ef-43f0-a80a-79cf17f4da90" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_49bd62d1-fff6-4417-9368-ca34745ace12" executionProbability="0.34"/>
+    <qbp:sequenceFlow elementId="node_12e65fd8-e650-4427-bfa5-d08104a2b876" executionProbability="0.33"/>
+    <qbp:sequenceFlow elementId="node_885e647c-2845-4ea2-ad98-f64670eaeba0" executionProbability="0.33"/>
+    <qbp:sequenceFlow elementId="node_19573b95-1ebc-4afd-881e-8c66a06978a9" executionProbability="0.34"/>
+    <qbp:sequenceFlow elementId="node_9d10e22f-99a0-46fa-9963-e6d8d051101d" executionProbability="0.33"/>
+    <qbp:sequenceFlow elementId="node_ea23aaf1-3e07-40c0-b51a-60c401008534" executionProbability="0.33"/>
+    <qbp:sequenceFlow elementId="node_23e89d83-8a34-400d-885e-e69cdfd16e93" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_93ad8f79-e2f4-4e20-8ee2-28e0bd97833a" executionProbability="0.5"/>
+    <qbp:sequenceFlow elementId="node_6c2a11d5-5c3e-4df2-a1f8-141480e8c419" executionProbability="0.34"/>
+    <qbp:sequenceFlow elementId="node_ffd12862-2b9c-43d8-8366-7882dd055aa8" executionProbability="0.33"/>
+    <qbp:sequenceFlow elementId="node_8006de3b-81b5-402b-af82-7de90fcc9904" executionProbability="0.33"/>
+  </qbp:sequenceFlows>
+</qbp:processSimulationInfo></definitions>
